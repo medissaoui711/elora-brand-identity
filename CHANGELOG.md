@@ -11,3 +11,9 @@
 - Added three exploratory logo routes: ÉLORA Flow, ÉLORA Emblem and ÉLORA Signature.
 - Added preliminary comparison criteria and refinement/approval gates.
 - Kept all three directions unapproved; no production artwork was released.
+
+## [0.3.0] — 2026-12-03
+- Recorded the owner's selection of route 02 — ÉLORA Emblem for further refinement.
+- Added an original SVG exploration board with three variants: 02A Soft Arch, 02B Facet Emblem and 02C Ribbon Crest.
+- Updated the root README, logo-concepts documentation and decision register.
+- Marked the three variants as exploratory; no final logo or production asset has been approved.
