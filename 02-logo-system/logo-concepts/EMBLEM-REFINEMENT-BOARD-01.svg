@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" role="img" aria-labelledby="title desc">
+<title id="title">ÉLORA Emblem — refinement exploration 01</title>
+<desc id="desc">Three original vector studies refining an abstract droplet and integrated E for the ÉLORA modern luxury perfume boutique identity.</desc>
+<defs>
+  <style>
+    .ink{fill:#171717}.gold{fill:#B99758}.paper{fill:#F5F0E7}.muted{fill:#756D60}
+    .heading{font-family:Arial,sans-serif;font-size:25px;letter-spacing:4px;font-weight:600}
+    .sub{font-family:Arial,sans-serif;font-size:15px;letter-spacing:2px}
+    .brand{font-family:Georgia,serif;font-size:43px;letter-spacing:13px}
+    .small{font-family:Arial,sans-serif;font-size:13px;letter-spacing:2px}
+  </style>
+</defs>
+<rect width="1600" height="1040" class="paper"/>
+<text x="800" y="82" text-anchor="middle" class="ink heading">ÉLORA  /  EMBLEM REFINEMENT</text>
+<text x="800" y="119" text-anchor="middle" class="muted sub">THREE DESIGN ROUTES · EXPLORATION 01 · NOT FINAL ARTWORK</text>
+<path d="M533 175V900 M1066 175V900" stroke="#D8CEBC" stroke-width="1.5"/>
+<!-- Route 01 -->
+<text x="266" y="208" text-anchor="middle" class="gold sub">01</text>
+<text x="266" y="248" text-anchor="middle" class="ink heading">SOFT ARCH</text>
+<text x="266" y="278" text-anchor="middle" class="muted small">ROUNDED / ARCHITECTURAL</text>
+<path class="ink" fill-rule="evenodd" d="M266 350 C218 414 165 466 165 543 C165 612 209 660 266 660 C323 660 367 612 367 543 C367 466 314 414 266 350 Z
+M222 520 H310 V540 H242 V565 H300 V585 H242 V611 H222 Z"/>
+<path d="M242 540H310 M242 565H300 M242 585H300" stroke="#F5F0E7" stroke-width="0"/>
+<text x="266" y="735" text-anchor="middle" class="ink brand">ÉLORA</text>
+<path d="M190 770H342" stroke="#B99758" stroke-width="2"/>
+<text x="266" y="811" text-anchor="middle" class="muted small">CALM · BALANCED · TIMELESS</text>
+<text x="266" y="850" text-anchor="middle" class="muted small">Focus: a softer outer contour</text>
+<!-- Route 02 -->
+<text x="800" y="208" text-anchor="middle" class="gold sub">02</text>
+<text x="800" y="248" text-anchor="middle" class="ink heading">FACET EMBLEM</text>
+<text x="800" y="278" text-anchor="middle" class="muted small">DISTINCTIVE / GEOMETRIC</text>
+<path class="gold" d="M800 345 C751 407 697 464 697 535 C697 607 741 654 800 654 C859 654 903 607 903 535 C903 464 849 407 800 345 Z"/>
+<path class="paper" d="M758 492 H841 V512 H779 V535 H829 V555 H779 V579 H841 V599 H758 Z"/>
+<path class="ink" d="M800 373 C759 425 718 474 718 536 C718 593 751 632 800 632 C849 632 882 593 882 536 C882 474 841 425 800 373 Z" opacity=".08"/>
+<text x="800" y="735" text-anchor="middle" class="ink brand">ÉLORA</text>
+<path d="M724 770H876" stroke="#B99758" stroke-width="2"/>
+<text x="800" y="811" text-anchor="middle" class="muted small">CONFIDENT · PRECISE · PREMIUM</text>
+<text x="800" y="850" text-anchor="middle" class="muted small">Focus: a memorable cut-out E</text>
+<!-- Route 03 -->
+<text x="1333" y="208" text-anchor="middle" class="gold sub">03</text>
+<text x="1333" y="248" text-anchor="middle" class="ink heading">RIBBON CREST</text>
+<text x="1333" y="278" text-anchor="middle" class="muted small">FLUID / CONTEMPORARY</text>
+<path class="ink" d="M1333 350 C1281 414 1234 470 1234 538 C1234 613 1275 660 1333 660 C1391 660 1432 613 1432 538 C1432 487 1407 444 1374 401 C1391 463 1384 497 1350 519 C1321 538 1290 537 1270 563 C1281 598 1304 620 1333 620 C1378 620 1408 584 1408 538 C1408 475 1368 420 1333 350 Z"/>
+<path class="paper" d="M1291 510 H1375 V530 H1312 V550 H1360 V570 H1312 V590 H1375 V610 H1291 Z"/>
+<text x="1333" y="735" text-anchor="middle" class="ink brand">ÉLORA</text>
+<path d="M1257 770H1409" stroke="#B99758" stroke-width="2"/>
+<text x="1333" y="811" text-anchor="middle" class="muted small">EXPRESSIVE · FLUID · MODERN</text>
+<text x="1333" y="850" text-anchor="middle" class="muted small">Focus: a flowing inner gesture</text>
+<rect x="120" y="925" width="1360" height="1" fill="#D8CEBC"/>
+<text x="800" y="970" text-anchor="middle" class="muted small">VECTOR STUDY · MONOCHROME-LED · COLOR AND TYPOGRAPHY ARE PROVISIONAL</text>
+</svg>
