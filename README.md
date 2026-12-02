@@ -53,6 +53,14 @@ The second study compares three symbol constructions, paired with a provisional 
 
 This study explores stacked and horizontal arrangements, a reversed dark-background presentation, and proportional references for 16 px, 24 px, 32 px and 12 mm. These are layout and scale illustrations only; they are not proof of legibility, print performance or final typography.
 
+### 02B geometry study
+
+![ÉLORA 02B geometry study 04](02-logo-system/logo-concepts/EMBLEM-02B-GEOMETRY-STUDY-04.svg)
+
+[Open 02B geometry study 04](02-logo-system/logo-concepts/EMBLEM-02B-GEOMETRY-STUDY-04.svg)
+
+The study compares the baseline E counterform with reinforced and widened alternatives, then presents monochrome/reverse examples and relative reduction samples. These are exploratory vector constructions, not verified pixel rendering or print tests. No option has been selected or approved.
+
 ### Required validation before logo approval
 
 - Compare the three symbols in pure black and reversed white.
