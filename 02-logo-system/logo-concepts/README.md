@@ -24,7 +24,7 @@ See [EMBLEM-REFINEMENT-BOARD-01.svg](EMBLEM-REFINEMENT-BOARD-01.svg) and the pro
 
 Studies 04 and 05 are exploratory screening sheets, not final recommendations or approvals. Reduction samples in studies 04 and 05 are relative SVG illustrations, not actual device-rendering or physical print proof. Exact-size raster screening is documented in study 06; physical reproduction tests remain pending.
 
-- [raster-tests/RASTER-SCREENING-06.md](raster-tests/RASTER-SCREENING-06.md) — documents and links the committed exact-size 16 px, 24 px and 32 px PNG exports for all three 02B constructions; reproducible with [scripts/render_02b_raster_tests.py](../../scripts/render_02b_raster_tests.py).
+- [raster-tests/RASTER-SCREENING-06.md](raster-tests/RASTER-SCREENING-06.md) — documents and links the committed exact-size 16 px, 24 px and 32 px PNG exports for all three 02B constructions, plus a 12 mm A4 print comparison sheet; reproducible with [scripts/render_02b_raster_tests.py](../../scripts/render_02b_raster_tests.py).
 
 ## Status
 
