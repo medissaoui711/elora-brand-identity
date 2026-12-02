@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1260" viewBox="0 0 1800 1260" role="img" aria-labelledby="t d">
+<title id="t">ÉLORA Facet Emblem — detailed refinement study 02</title>
+<desc id="d">Three refinements of the geometric droplet and negative-space E, shown on light and dark backgrounds with symbol-only and wordmark lockups. Exploratory, not approved artwork.</desc>
+<defs>
+ <style>
+  .bg{fill:#F5F0E7}.dark{fill:#171717}.gold{fill:#B99758}.ink{fill:#171717}.muted{fill:#756D60}
+  .h{font:600 25px Arial,sans-serif;letter-spacing:4px}.s{font:14px Arial,sans-serif;letter-spacing:2px}
+  .brand{font:48px Georgia,serif;letter-spacing:13px}.tiny{font:12px Arial,sans-serif;letter-spacing:1.7px}
+ </style>
+ <!-- Variant A: crisp, balanced outer droplet; E counterform is a clear stepped glyph -->
+ <path id="a" fill-rule="evenodd" d="M300 0 C225 94 126 190 126 322 C126 431 194 500 300 500 C406 500 474 431 474 322 C474 190 375 94 300 0 Z
+ M222 245 H378 V280 H263 V316 H354 V350 H263 V385 H378 V420 H222 Z"/>
+ <!-- Variant B: narrower, taller contour and more open E -->
+ <path id="b" fill-rule="evenodd" d="M300 0 C242 83 158 174 158 318 C158 434 212 500 300 500 C388 500 442 434 442 318 C442 174 358 83 300 0 Z
+ M226 238 H374 V273 H263 V314 H351 V349 H263 V390 H374 V425 H226 Z"/>
+ <!-- Variant C: faceted shoulders and slightly angular lower body -->
+ <path id="c" fill-rule="evenodd" d="M300 0 L458 188 Q480 220 480 319 Q480 500 300 500 Q120 500 120 319 Q120 220 142 188 Z
+ M218 238 H382 V274 H257 V314 H355 V350 H257 V390 H382 V426 H218 Z"/>
+</defs>
+<rect width="1800" height="1260" class="bg"/>
+<text x="900" y="76" text-anchor="middle" class="ink h">ÉLORA / FACET EMBLEM — REFINEMENT 02</text>
+<text x="900" y="111" text-anchor="middle" class="muted s">GEOMETRY · NEGATIVE-SPACE E · MONOCHROME FIRST · EXPLORATORY</text>
+<path d="M600 160V1160 M1200 160V1160" stroke="#D8CEBC" stroke-width="2"/>
+<!-- A -->
+<text x="300" y="190" text-anchor="middle" class="gold s">02B–A</text>
+<text x="300" y="229" text-anchor="middle" class="ink h">BALANCED FACET</text>
+<text x="300" y="260" text-anchor="middle" class="muted tiny">SYMMETRIC / CLEAR COUNTERFORM</text>
+<g transform="translate(150 315) scale(.5)"><use href="#a" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#a" class="ink"/></g>
+<text x="300" y="610" text-anchor="middle" class="ink brand">ÉLORA</text>
+<path d="M210 645H390" stroke="#B99758" stroke-width="2"/>
+<text x="300" y="685" text-anchor="middle" class="muted tiny">SYMBOL + WORDMARK LOCKUP</text>
+<rect x="90" y="730" width="420" height="170" rx="4" class="dark"/>
+<g transform="translate(250 754) scale(.2)"><use href="#a" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#F5F0E7"/></g>
+<text x="300" y="870" text-anchor="middle" fill="#F5F0E7" class="tiny">REVERSED MONOCHROME</text>
+<text x="300" y="950" text-anchor="middle" class="muted tiny">Test: recognizability at reduced scale</text>
+<text x="300" y="980" text-anchor="middle" class="muted tiny">Risk: may feel too conventional</text>
+<!-- B -->
+<text x="900" y="190" text-anchor="middle" class="gold s">02B–B</text>
+<text x="900" y="229" text-anchor="middle" class="ink h">TALL EMBLEM</text>
+<text x="900" y="260" text-anchor="middle" class="muted tiny">VERTICAL / MORE DISTINCTIVE</text>
+<g transform="translate(750 315) scale(.5)"><use href="#b" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#b" class="ink"/></g>
+<text x="900" y="610" text-anchor="middle" class="ink brand">ÉLORA</text>
+<path d="M810 645H990" stroke="#B99758" stroke-width="2"/>
+<text x="900" y="685" text-anchor="middle" class="muted tiny">SYMBOL + WORDMARK LOCKUP</text>
+<rect x="690" y="730" width="420" height="170" rx="4" class="dark"/>
+<g transform="translate(850 754) scale(.2)"><use href="#b" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#F5F0E7"/></g>
+<text x="900" y="870" text-anchor="middle" fill="#F5F0E7" class="tiny">REVERSED MONOCHROME</text>
+<text x="900" y="950" text-anchor="middle" class="muted tiny">Test: premium vertical silhouette</text>
+<text x="900" y="980" text-anchor="middle" class="muted tiny">Risk: E bars may merge when small</text>
+<!-- C -->
+<text x="1500" y="190" text-anchor="middle" class="gold s">02B–C</text>
+<text x="1500" y="229" text-anchor="middle" class="ink h">CUT FACET</text>
+<text x="1500" y="260" text-anchor="middle" class="muted tiny">ANGULAR / ARCHITECTURAL</text>
+<g transform="translate(1350 315) scale(.5)"><use href="#c" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#c" class="ink"/></g>
+<text x="1500" y="610" text-anchor="middle" class="ink brand">ÉLORA</text>
+<path d="M1410 645H1590" stroke="#B99758" stroke-width="2"/>
+<text x="1500" y="685" text-anchor="middle" class="muted tiny">SYMBOL + WORDMARK LOCKUP</text>
+<rect x="1290" y="730" width="420" height="170" rx="4" class="dark"/>
+<g transform="translate(1450 754) scale(.2)"><use href="#c" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#c" fill="#F5F0E7"/></g>
+<text x="1500" y="870" text-anchor="middle" fill="#F5F0E7" class="tiny">REVERSED MONOCHROME</text>
+<text x="1500" y="950" text-anchor="middle" class="muted tiny">Test: stronger ownable silhouette</text>
+<text x="1500" y="980" text-anchor="middle" class="muted tiny">Risk: could feel too rigid</text>
+<path d="M100 1040H1700" stroke="#D8CEBC" stroke-width="1.5"/>
+<text x="900" y="1085" text-anchor="middle" class="ink s">DESIGN REVIEW NOTES</text>
+<text x="900" y="1125" text-anchor="middle" class="muted tiny">A prioritizes balance · B prioritizes vertical elegance · C prioritizes distinctive geometry</text>
+<text x="900" y="1160" text-anchor="middle" class="muted tiny">All geometry, type and color remain provisional. No trademark, print or production validation has been completed.</text>
+</svg>
