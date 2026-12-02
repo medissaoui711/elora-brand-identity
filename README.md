@@ -61,6 +61,12 @@ This study explores stacked and horizontal arrangements, a reversed dark-backgro
 
 The study compares the baseline E counterform with reinforced and widened alternatives, then presents monochrome/reverse examples and relative reduction samples. These are exploratory vector constructions, not verified pixel rendering or print tests. No option has been selected or approved.
 
+### 02B reproduction screening
+
+[Open 02B reproduction and contrast test 05](02-logo-system/logo-concepts/EMBLEM-02B-REPRODUCTION-TEST-05.svg)
+
+This screening sheet compares symbol-only presentations on light and reversed dark fields, plus relative reduction illustrations for the baseline, reinforced and widened constructions. These are vector illustrations only, not actual browser pixel captures, device screenshots or physical print samples. Exact raster and physical reproduction tests remain pending.
+
 ### Required validation before logo approval
 
 - Compare the three symbols in pure black and reversed white.
