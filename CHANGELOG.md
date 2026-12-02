@@ -23,3 +23,9 @@
 - Compared three constructions: Balanced Facet, Tall Emblem and Cut Facet.
 - Included provisional wordmark pairings and light/dark monochrome presentation for review.
 - Updated the README and concept record; all artwork remains exploratory and unapproved.
+
+## [0.5.0] — 2026-12-03
+- Added a Tall Emblem lockup and scale study covering stacked, horizontal and reversed presentations.
+- Added proportional reference samples for 16 px, 24 px, 32 px and 12 mm review points.
+- Linked the new study from the project overview and concept record.
+- Clarified that size samples are illustrative only and do not constitute legibility or print validation.
