@@ -29,3 +29,9 @@
 - Added proportional reference samples for 16 px, 24 px, 32 px and 12 mm review points.
 - Linked the new study from the project overview and concept record.
 - Clarified that size samples are illustrative only and do not constitute legibility or print validation.
+
+## [0.6.0] — 2026-12-03
+- Added an exploratory 02B geometry study comparing baseline, reinforced and widened E counterforms.
+- Included monochrome/reverse presentations and relative reduction illustrations.
+- Updated logo-concept documentation and linked the new study.
+- Kept all constructions exploratory; no final logo, typography or production asset was approved.
