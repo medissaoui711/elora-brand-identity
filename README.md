@@ -13,8 +13,38 @@
 - **Positioning direction:** Modern Luxury
 - **Personality:** Quiet, contemporary elegance
 - **Initial palette direction:** Beige, champagne gold, and black
-- **Logo direction:** Explore an abstract droplet integrated with an expressive geometric/flowing “E”
+- **Selected logo route:** **02 — ÉLORA Emblem** (selected for refinement; final artwork is not approved)
+- **Symbol brief:** A distinctive abstract droplet with an integrated geometric “E”, using negative space and a softened architectural contour
 - **Initial store reference:** 16 m² (approximately 4 × 4 m); final design must follow a surveyed premises
+
+## Logo development — selected route 02
+
+The project owner selected **ÉLORA Emblem** as the direction to develop. The selection authorizes refinement of this route; it does not approve a final logo, exact proportions, typography, colors, or production files.
+
+### Visual exploration board
+
+![ÉLORA Emblem — three refinement routes](02-logo-system/logo-concepts/EMBLEM-REFINEMENT-BOARD-01.svg)
+
+[Open the vector exploration board](02-logo-system/logo-concepts/EMBLEM-REFINEMENT-BOARD-01.svg)
+
+### Three design directions within route 02
+
+| Direction | Design idea | Intended character | Main design test |
+|---|---|---|---|
+| **02A — Soft Arch** | Rounded droplet silhouette with a calm, cut-out E | Quiet, balanced, timeless | Ensure the symbol feels distinctive rather than generic |
+| **02B — Facet Emblem** | More geometric droplet with a clearly carved negative-space E | Confident, precise, premium | Preserve a recognizable E while avoiding a shield or crest impression |
+| **02C — Ribbon Crest** | A more fluid outer contour with a continuous inner E gesture | Expressive, fluid, contemporary | Keep the form simple and legible at small sizes |
+
+**Current working recommendation:** 02B — Facet Emblem is the strongest starting point for the next refinement pass because the E is most explicit while the silhouette remains structured. This is a design recommendation, not an owner-approved final selection. All three variants remain exploratory.
+
+### Required validation before logo approval
+
+- Compare the three symbols in pure black and reversed white.
+- Test symbol-only and combined symbol/wordmark lockups.
+- Check legibility at 16 px, 24 px, 32 px and 12 mm print width.
+- Inspect the É accent, letter spacing, optical balance and wordmark proportions.
+- Test light and dark backgrounds and likely foil/engraving reproduction.
+- Conduct a similarity and trademark review before commercial release.
 
 ## Important status rule
 
@@ -47,12 +77,14 @@ No concept sketch, mockup, suggested color value, font, slogan, or indicative di
 4. Do not finalize furniture, signage, or fabrication dimensions before the actual shop is selected and measured.
 5. The launch business model is resale of ready-made perfumes sourced from suppliers; perfume blending is only a possible future expansion, not the launch activity.
 6. Avoid claims of authenticity, exclusivity, origin, or performance unless substantiated for the relevant products.
+7. Create and store all design work directly in this repository; do not treat chat-generated previews as project deliverables.
 
 ## Getting started
 
 Read `BRAND_MASTER_GUIDE.md`, then review:
 - `08-decisions/approved-decisions.md`
 - `08-decisions/pending-decisions.md`
+- `02-logo-system/logo-concepts/CONCEPT-EXPLORATION-01.md`
 
 ## Languages
 
