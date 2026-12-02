@@ -39,6 +39,10 @@ A local render was generated and inspected at 16 px and 32 px for the reinforced
 - No trademark or similarity review has been completed.
 - No variant is selected or approved by this test.
 
+## Physical-size proof sheet
+
+[Open the 12 mm A4 print comparison sheet — study 07](EMBLEM-02B-12MM-PRINT-TEST-07.svg). It places all three constructions in positive and reversed monochrome at a nominal 12 mm symbol height and includes a 20 × 20 mm measurement control. Print at 100% and verify the control square before evaluating. This is a printable test sheet, not evidence that a physical print has already been produced or inspected.
+
 ## Next validation gate
 
 Compare all nine PNGs at native 100% display scale, then test the shortlisted construction in a real 12 mm print sample and likely foil/engraving processes. The owner retains the final selection decision.
