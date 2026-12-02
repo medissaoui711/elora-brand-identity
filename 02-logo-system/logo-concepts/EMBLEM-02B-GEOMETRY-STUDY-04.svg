@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1180" viewBox="0 0 1800 1180" role="img" aria-labelledby="title desc">
+<title id="title">ÉLORA Emblem 02B geometry study 04</title>
+<desc id="desc">Exploratory comparison of three geometric constructions for the ÉLORA 02B emblem: baseline counterform, reinforced E counterform, and widened E counterform. Includes monochrome and small-scale visual checks.</desc>
+<defs>
+  <style>
+    .paper{fill:#F5F0E7}.ink{fill:#171717}.gold{fill:#B99758}.muted{fill:#756D60}.rule{stroke:#D8CEBC;stroke-width:2}
+    .head{font:600 27px Arial,sans-serif;letter-spacing:3px}.sub{font:14px Arial,sans-serif;letter-spacing:2px}
+    .name{font:44px Georgia,serif;letter-spacing:10px}.label{font:600 17px Arial,sans-serif;letter-spacing:1.8px}
+    .note{font:13px Arial,sans-serif;letter-spacing:.4px}
+  </style>
+  <path id="outer" d="M300 0 C242 83 158 174 158 318 C158 434 212 500 300 500 C388 500 442 434 442 318 C442 174 358 83 300 0 Z"/>
+  <path id="cut-base" d="M226 238 H374 V273 H263 V314 H351 V349 H263 V390 H374 V425 H226 Z"/>
+  <path id="cut-strong" d="M210 226 H390 V274 H258 V309 H360 V357 H258 V390 H390 V438 H210 Z"/>
+  <path id="cut-wide" d="M198 220 H402 V270 H252 V307 H370 V357 H252 V394 H402 V444 H198 Z"/>
+  <g id="baseline"><use href="#outer"/><use href="#cut-base" fill="#F5F0E7"/></g>
+  <g id="strong"><use href="#outer"/><use href="#cut-strong" fill="#F5F0E7"/></g>
+  <g id="wide"><use href="#outer"/><use href="#cut-wide" fill="#F5F0E7"/></g>
+</defs>
+<rect width="1800" height="1180" class="paper"/>
+<text x="900" y="70" text-anchor="middle" class="ink head">ÉLORA / 02B EMBLEM</text>
+<text x="900" y="105" text-anchor="middle" class="muted sub">GEOMETRY STUDY 04 · EXPLORATORY / NOT APPROVED</text>
+<path d="M600 150V850 M1200 150V850" class="rule"/>
+<g transform="translate(90 155)">
+ <text x="210" y="0" text-anchor="middle" class="gold label">A / BASELINE COUNTERFORM</text>
+ <g transform="translate(60 70) scale(.5)" class="ink"><use href="#baseline"/></g>
+ <text x="210" y="370" text-anchor="middle" class="ink name">ÉLORA</text>
+ <text x="210" y="410" text-anchor="middle" class="muted note">Current 02B-B reference geometry</text>
+ <text x="210" y="450" text-anchor="middle" class="muted note">E cutout remains relatively fine</text>
+</g>
+<g transform="translate(690 155)">
+ <text x="210" y="0" text-anchor="middle" class="gold label">B / REINFORCED E</text>
+ <g transform="translate(60 70) scale(.5)" class="ink"><use href="#strong"/></g>
+ <text x="210" y="370" text-anchor="middle" class="ink name">ÉLORA</text>
+ <text x="210" y="410" text-anchor="middle" class="muted note">Thicker horizontal and vertical strokes</text>
+ <text x="210" y="450" text-anchor="middle" class="muted note">Designed to resist small-size collapse</text>
+</g>
+<g transform="translate(1290 155)">
+ <text x="210" y="0" text-anchor="middle" class="gold label">C / WIDE E COUNTERFORM</text>
+ <g transform="translate(60 70) scale(.5)" class="ink"><use href="#wide"/></g>
+ <text x="210" y="370" text-anchor="middle" class="ink name">ÉLORA</text>
+ <text x="210" y="410" text-anchor="middle" class="muted note">Wider E with more open interior spacing</text>
+ <text x="210" y="450" text-anchor="middle" class="muted note">Tests clarity against a simpler silhouette</text>
+</g>
+<path d="M80 660H1720" class="rule"/>
+<text x="900" y="710" text-anchor="middle" class="ink label">MONOCHROME / REVERSE CHECK</text>
+<rect x="130" y="750" width="700" height="165" rx="5" class="ink"/>
+<g transform="translate(205 770) scale(.25)" fill="#F5F0E7"><use href="#strong"/></g>
+<text x="565" y="860" text-anchor="middle" fill="#F5F0E7" class="name">ÉLORA</text>
+<rect x="970" y="750" width="700" height="165" rx="5" fill="#E8DDC8"/>
+<g transform="translate(1045 770) scale(.25)" class="ink"><use href="#strong"/></g>
+<text x="1405" y="860" text-anchor="middle" class="ink name">ÉLORA</text>
+<path d="M80 955H1720" class="rule"/>
+<text x="900" y="1000" text-anchor="middle" class="ink label">RELATIVE REDUCTION CHECK · NOT A DEVICE SCREENSHOT OR PRINT PROOF</text>
+<g class="ink">
+ <g transform="translate(300 1020) scale(.032)"><use href="#baseline"/></g>
+ <g transform="translate(550 1020) scale(.032)"><use href="#strong"/></g>
+ <g transform="translate(900 1020) scale(.048)"><use href="#strong"/></g>
+ <g transform="translate(1300 1020) scale(.064)"><use href="#strong"/></g>
+</g>
+<text x="300" y="1095" text-anchor="middle" class="muted note">A / 16 UNIT</text>
+<text x="550" y="1095" text-anchor="middle" class="muted note">B / 16 UNIT</text>
+<text x="900" y="1095" text-anchor="middle" class="muted note">B / 24 UNIT</text>
+<text x="1300" y="1095" text-anchor="middle" class="muted note">B / 32 UNIT</text>
+<text x="900" y="1145" text-anchor="middle" class="muted note">All constructions are exploratory. Final selection requires rendered pixel inspection and physical reproduction tests.</text>
+</svg>
