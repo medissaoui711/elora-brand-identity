@@ -67,6 +67,12 @@ The study compares the baseline E counterform with reinforced and widened altern
 
 This screening sheet compares symbol-only presentations on light and reversed dark fields, plus relative reduction illustrations for the baseline, reinforced and widened constructions. These are vector illustrations only, not actual browser pixel captures, device screenshots or physical print samples. Exact raster and physical reproduction tests remain pending.
 
+### Exact-size raster screening 06
+
+[Open the 02B exact-size raster screening record](02-logo-system/logo-concepts/raster-tests/RASTER-SCREENING-06.md)
+
+A reproducible script now renders all three 02B constructions at exact 16 px, 24 px and 32 px PNG canvas sizes. The outputs are exploratory test artifacts, not production assets. Initial inspection indicates that the E counterform is more constrained at 16 px than at 32 px; no option has been selected or approved.
+
 ### Required validation before logo approval
 
 - Compare the three symbols in pure black and reversed white.
