@@ -53,3 +53,8 @@
 - Added a structured physical reproduction proof record for the 12 mm paper print test, including scale-control measurement, separate observations for 02B–A/B/C, evidence references and an owner-decision section.
 - Explicitly separated paper-print observations from future foil, embossing, engraving and other supplier-process tests.
 - Recorded the physical test as pending; no physical sample has been received or inspected and no logo variant has been approved.
+
+## [0.10.0] — 2026-12-03
+- Reviewed the submitted 12 mm test-sheet image and identified a reversed-monochrome construction error: the E counterform was rendered white against the white symbol.
+- Corrected the reversed samples in the source SVG by knocking out each E counterform in the black background color.
+- Updated the physical proof record to distinguish image review from verified physical printing and measurement; 100% scale and the 20 × 20 mm control remain unverified.
