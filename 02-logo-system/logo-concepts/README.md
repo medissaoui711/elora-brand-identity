@@ -15,6 +15,14 @@ The current refinement board presents three variants within this route:
 
 See [EMBLEM-REFINEMENT-BOARD-01.svg](EMBLEM-REFINEMENT-BOARD-01.svg) and the project [README](../../../README.md) for the visual comparison and review criteria.
 
+## 02B studies
+
+- [EMBLEM-02B-REFINEMENT-02.svg](EMBLEM-02B-REFINEMENT-02.svg) — compares three 02B constructions.
+- [EMBLEM-02B-LOCKUP-SCALE-STUDY-03.svg](EMBLEM-02B-LOCKUP-SCALE-STUDY-03.svg) — explores stacked/horizontal lockups and proportional size references.
+- [EMBLEM-02B-GEOMETRY-STUDY-04.svg](EMBLEM-02B-GEOMETRY-STUDY-04.svg) — compares the baseline E counterform with reinforced and widened alternatives, including monochrome/reverse presentations.
+
+Study 04 is a geometry experiment, not a final recommendation or an approval. Its reduction samples are relative SVG illustrations and must not be treated as actual device-rendering or print proof.
+
 ## Status
 
-All three variants are exploratory vector studies. None is approved as the final logo or production artwork. Final selection requires monochrome, small-size, background, typography, and reproduction tests.
+All variants and construction studies remain exploratory. None is approved as the final logo or production artwork. Final selection requires real rendering, small-size legibility, typography, background, similarity, and reproduction tests.
