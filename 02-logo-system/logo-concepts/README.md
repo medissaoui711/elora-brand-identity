@@ -22,9 +22,9 @@ See [EMBLEM-REFINEMENT-BOARD-01.svg](EMBLEM-REFINEMENT-BOARD-01.svg) and the pro
 - [EMBLEM-02B-GEOMETRY-STUDY-04.svg](EMBLEM-02B-GEOMETRY-STUDY-04.svg) — compares the baseline E counterform with reinforced and widened alternatives.
 - [EMBLEM-02B-REPRODUCTION-TEST-05.svg](EMBLEM-02B-REPRODUCTION-TEST-05.svg) — compares symbol-only light/reverse presentations and relative reduction samples.
 
-Studies 04 and 05 are exploratory screening sheets, not final recommendations or approvals. Reduction samples are relative SVG illustrations, not actual device-rendering or physical print proof. Exact raster exports and physical reproduction tests remain pending.
+Studies 04 and 05 are exploratory screening sheets, not final recommendations or approvals. Reduction samples in studies 04 and 05 are relative SVG illustrations, not actual device-rendering or physical print proof. Exact-size raster screening is documented in study 06; physical reproduction tests remain pending.
 
-- [raster-tests/RASTER-SCREENING-06.md](raster-tests/RASTER-SCREENING-06.md) — documents exact-size 16 px, 24 px and 32 px PNG rendering for all three 02B constructions; reproducible with [scripts/render_02b_raster_tests.py](../../../scripts/render_02b_raster_tests.py).
+- [raster-tests/RASTER-SCREENING-06.md](raster-tests/RASTER-SCREENING-06.md) — documents exact-size 16 px, 24 px and 32 px PNG rendering for all three 02B constructions; reproducible with [scripts/render_02b_raster_tests.py](../../scripts/render_02b_raster_tests.py).
 
 ## Status
 
