@@ -48,3 +48,8 @@
 - Added a screening record documenting the initial 16 px/32 px observation and the remaining physical reproduction gates.
 - Added an A4 print-at-100% comparison sheet for all three constructions at a nominal 12 mm symbol height, with a 20 × 20 mm scale control.
 - Kept raster outputs exploratory; no final logo or production asset was approved.
+
+## [0.9.0] — 2026-12-03
+- Added a structured physical reproduction proof record for the 12 mm paper print test, including scale-control measurement, separate observations for 02B–A/B/C, evidence references and an owner-decision section.
+- Explicitly separated paper-print observations from future foil, embossing, engraving and other supplier-process tests.
+- Recorded the physical test as pending; no physical sample has been received or inspected and no logo variant has been approved.
