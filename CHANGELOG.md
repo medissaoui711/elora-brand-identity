@@ -46,4 +46,5 @@
 ## [0.8.0] — 2026-12-03
 - Added a reproducible Python/CairoSVG script and nine committed exact-size 16 px, 24 px and 32 px PNG exports for all three 02B constructions, rendered from study 05 path geometry.
 - Added a screening record documenting the initial 16 px/32 px observation and the remaining physical reproduction gates.
+- Added an A4 print-at-100% comparison sheet for all three constructions at a nominal 12 mm symbol height, with a 20 × 20 mm scale control.
 - Kept raster outputs exploratory; no final logo or production asset was approved.
