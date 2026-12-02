@@ -10,7 +10,7 @@ Move beyond proportional vector illustrations by rendering the three 02B counter
 
 ## Reproducible output
 
-The script at [scripts/render_02b_raster_tests.py](../../../../scripts/render_02b_raster_tests.py) creates nine transparent PNG files:
+The script at [scripts/render_02b_raster_tests.py](../../../scripts/render_02b_raster_tests.py) creates nine transparent PNG files:
 
 | Construction | 16 px | 24 px | 32 px |
 |---|---|---|---|
