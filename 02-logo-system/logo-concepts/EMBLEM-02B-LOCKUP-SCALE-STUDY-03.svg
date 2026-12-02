@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">ÉLORA 02B Tall Emblem — lockup and scale study 03</title>
+<desc id="desc">Exploratory construction study showing the Tall Emblem symbol, provisional wordmark lockups, and scale samples at 16, 24 and 32 pixels plus a 12 millimeter print reference.</desc>
+<defs>
+ <style>
+ .paper{fill:#F5F0E7}.ink{fill:#171717}.gold{fill:#B99758}.muted{fill:#756D60}.line{stroke:#D8CEBC;stroke-width:1.5}
+ .h{font:600 24px Arial,sans-serif;letter-spacing:3px}.s{font:14px Arial,sans-serif;letter-spacing:2px}.tiny{font:12px Arial,sans-serif;letter-spacing:1.3px}
+ .brand{font:48px Georgia,serif;letter-spacing:12px}
+ </style>
+ <path id="mark" fill-rule="evenodd" d="M300 0 C242 83 158 174 158 318 C158 434 212 500 300 500 C388 500 442 434 442 318 C442 174 358 83 300 0 Z M226 238 H374 V273 H263 V314 H351 V349 H263 V390 H374 V425 H226 Z"/>
+</defs>
+<rect width="1600" height="1120" class="paper"/>
+<text x="800" y="72" text-anchor="middle" class="ink h">ÉLORA / 02B TALL EMBLEM</text>
+<text x="800" y="108" text-anchor="middle" class="muted s">LOCKUP &amp; SCALE STUDY 03 · EXPLORATORY ONLY</text>
+<path d="M800 150V1010" class="line"/>
+<!-- symbol and wordmark -->
+<text x="390" y="190" text-anchor="middle" class="gold s">01 / SYMBOL + WORDMARK</text>
+<g transform="translate(240 240) scale(.5)"><use xlink:href="#mark" class="ink"/></g>
+<text x="390" y="560" text-anchor="middle" class="ink brand">ÉLORA</text>
+<path d="M270 596H510" stroke="#B99758" stroke-width="2"/>
+<text x="390" y="635" text-anchor="middle" class="muted tiny">STACKED / PRIMARY PRESENTATION</text>
+<!-- horizontal lockup -->
+<text x="1190" y="190" text-anchor="middle" class="gold s">02 / HORIZONTAL LOCKUP</text>
+<g transform="translate(880 290) scale(.28)"><use xlink:href="#mark" class="ink"/></g>
+<text x="1190" y="440" text-anchor="middle" class="ink brand">ÉLORA</text>
+<path d="M930 490H1450" stroke="#B99758" stroke-width="2"/>
+<text x="1190" y="530" text-anchor="middle" class="muted tiny">SIDE-BY-SIDE / PROVISIONAL SPACING</text>
+<rect x="900" y="590" width="580" height="145" rx="4" class="ink"/>
+<g transform="translate(970 610) scale(.22)"><use xlink:href="#mark" fill="#F5F0E7"/></g>
+<text x="1240" y="690" text-anchor="middle" fill="#F5F0E7" class="brand">ÉLORA</text>
+<text x="1190" y="770" text-anchor="middle" class="muted tiny">REVERSED LOCKUP / LIGHT MARK ON DARK FIELD</text>
+<!-- scale test -->
+<path d="M100 820H1500" class="line"/>
+<text x="800" y="865" text-anchor="middle" class="ink s">03 / SYMBOL SCALE CHECK</text>
+<g class="ink">
+ <g transform="translate(190 900) scale(.032)"><use xlink:href="#mark"/></g>
+ <g transform="translate(490 900) scale(.048)"><use xlink:href="#mark"/></g>
+ <g transform="translate(820 900) scale(.064)"><use xlink:href="#mark"/></g>
+ <g transform="translate(1180 900) scale(.12)"><use xlink:href="#mark"/></g>
+</g>
+<text x="190" y="1010" text-anchor="middle" class="muted tiny">16 PX REF.</text>
+<text x="490" y="1010" text-anchor="middle" class="muted tiny">24 PX REF.</text>
+<text x="820" y="1010" text-anchor="middle" class="muted tiny">32 PX REF.</text>
+<text x="1180" y="1010" text-anchor="middle" class="muted tiny">12 MM REF.</text>
+<text x="800" y="1065" text-anchor="middle" class="muted tiny">Screen/print references are proportional illustrations, not physical proof. Verify with real rendering, print and reproduction tests.</text>
+</svg>
