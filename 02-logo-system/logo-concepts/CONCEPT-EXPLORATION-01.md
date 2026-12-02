@@ -1,7 +1,7 @@
 # ÉLORA — Logo Concept Exploration 01
 
 **Status:** Historical concept exploration; route 02 selected for refinement  
-**Revision:** 0.2.0  
+**Revision:** 0.3.0  
 **Purpose:** Record the three original logo routes and preserve the rationale for the owner's selection.
 
 ## Shared design requirements
@@ -54,7 +54,9 @@ The selected Emblem route has been translated into three vector studies for comp
 | **02B — Facet Emblem** | Geometric droplet with a more explicit negative-space E | Clear E recognition without a shield/crest appearance |
 | **02C — Ribbon Crest** | Fluid contour with a continuous inner E gesture | Simplicity and legibility at small sizes |
 
-The initial comparison is documented in [EMBLEM-REFINEMENT-BOARD-01.svg](EMBLEM-REFINEMENT-BOARD-01.svg). A deeper study of route 02B is documented in [EMBLEM-02B-REFINEMENT-02.svg](EMBLEM-02B-REFINEMENT-02.svg). Both are exploratory vector presentations, not final logos. A further [lockup and scale study](EMBLEM-02B-LOCKUP-SCALE-STUDY-03.svg) explores stacked and horizontal compositions, reversed use and proportional size references.
+The initial comparison is documented in [EMBLEM-REFINEMENT-BOARD-01.svg](EMBLEM-REFINEMENT-BOARD-01.svg). A deeper study of route 02B is documented in [EMBLEM-02B-REFINEMENT-02.svg](EMBLEM-02B-REFINEMENT-02.svg). Both are exploratory vector presentations, not final logos.
+
+The [lockup and scale study](EMBLEM-02B-LOCKUP-SCALE-STUDY-03.svg) explores stacked and horizontal compositions, reversed use and proportional size references. The [geometry study 04](EMBLEM-02B-GEOMETRY-STUDY-04.svg) compares the baseline 02B counterform with reinforced and widened E cutouts. These samples are construction experiments only; they do not establish legibility or reproduction performance.
 
 ### Detailed 02B constructions
 
@@ -64,15 +66,13 @@ The initial comparison is documented in [EMBLEM-REFINEMENT-BOARD-01.svg](EMBLEM-
 | **02B–B Tall Emblem** | Narrower, taller droplet with vertically emphasized E | Elegant vertical profile; internal E gaps may close at small sizes |
 | **02B–C Cut Facet** | Angular shoulders and architectural outer contour | Stronger silhouette; risk of excessive rigidity |
 
-The study includes provisional wordmark pairings and light/dark monochrome presentation. These are visual comparisons only; typography has not been selected or licensed, and no production testing has been completed.
-
-The follow-up lockup study explores symbol/wordmark arrangements and reference sizes. Its scale samples are proportional illustrations, not verified pixel-rendering or physical print tests.
+The studies include provisional wordmark pairings and light/dark monochrome presentations. Typography has not been selected or licensed, and no production testing has been completed.
 
 ## Next review criteria
 
 1. Compare the three symbols in pure black and reversed white.
 2. Test symbol-only, wordmark-only and combined lockups.
-3. Test 16 px, 24 px, 32 px and 12 mm print width.
+3. Test 16 px, 24 px, 32 px and 12 mm print width using actual raster exports and physical output.
 4. Check the acute accent, optical balance and wordmark spacing.
 5. Test light/dark backgrounds and likely foil/engraving reproduction.
 6. Conduct a similarity and trademark review before commercial release.
