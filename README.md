@@ -45,6 +45,14 @@ The project owner selected **ÉLORA Emblem** as the direction to develop. The se
 
 The second study compares three symbol constructions, paired with a provisional wordmark, on light and dark backgrounds. It is intended to expose silhouette, negative-space and contrast trade-offs before a final construction is selected.
 
+### Lockup and scale study
+
+![ÉLORA 02B Tall Emblem — lockup and scale study](02-logo-system/logo-concepts/EMBLEM-02B-LOCKUP-SCALE-STUDY-03.svg)
+
+[Open lockup and scale study](02-logo-system/logo-concepts/EMBLEM-02B-LOCKUP-SCALE-STUDY-03.svg)
+
+This study explores stacked and horizontal arrangements, a reversed dark-background presentation, and proportional references for 16 px, 24 px, 32 px and 12 mm. These are layout and scale illustrations only; they are not proof of legibility, print performance or final typography.
+
 ### Required validation before logo approval
 
 - Compare the three symbols in pure black and reversed white.
