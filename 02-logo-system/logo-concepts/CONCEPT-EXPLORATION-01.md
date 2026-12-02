@@ -54,7 +54,17 @@ The selected Emblem route has been translated into three vector studies for comp
 | **02B — Facet Emblem** | Geometric droplet with a more explicit negative-space E | Clear E recognition without a shield/crest appearance |
 | **02C — Ribbon Crest** | Fluid contour with a continuous inner E gesture | Simplicity and legibility at small sizes |
 
-The studies are documented in [EMBLEM-REFINEMENT-BOARD-01.svg](EMBLEM-REFINEMENT-BOARD-01.svg). The board is an exploratory vector presentation, not a final logo.
+The initial comparison is documented in [EMBLEM-REFINEMENT-BOARD-01.svg](EMBLEM-REFINEMENT-BOARD-01.svg). A deeper study of route 02B is documented in [EMBLEM-02B-REFINEMENT-02.svg](EMBLEM-02B-REFINEMENT-02.svg). Both are exploratory vector presentations, not final logos.
+
+### Detailed 02B constructions
+
+| Study | Construction | Main trade-off |
+|---|---|---|
+| **02B–A Balanced Facet** | Balanced width and clear stepped E counterform | Familiar, balanced silhouette; distinctiveness must be tested |
+| **02B–B Tall Emblem** | Narrower, taller droplet with vertically emphasized E | Elegant vertical profile; internal E gaps may close at small sizes |
+| **02B–C Cut Facet** | Angular shoulders and architectural outer contour | Stronger silhouette; risk of excessive rigidity |
+
+The study includes provisional wordmark pairings and light/dark monochrome presentation. These are visual comparisons only; typography has not been selected or licensed, and no production testing has been completed.
 
 ## Next review criteria
 
