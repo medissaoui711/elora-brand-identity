@@ -56,7 +56,7 @@ The selected Emblem route has been translated into three vector studies for comp
 
 The initial comparison is documented in [EMBLEM-REFINEMENT-BOARD-01.svg](EMBLEM-REFINEMENT-BOARD-01.svg). A deeper study of route 02B is documented in [EMBLEM-02B-REFINEMENT-02.svg](EMBLEM-02B-REFINEMENT-02.svg). Both are exploratory vector presentations, not final logos.
 
-The [lockup and scale study](EMBLEM-02B-LOCKUP-SCALE-STUDY-03.svg) explores stacked and horizontal compositions, reversed use and proportional size references. The [geometry study 04](EMBLEM-02B-GEOMETRY-STUDY-04.svg) compares the baseline 02B counterform with reinforced and widened E cutouts. These samples are construction experiments only; they do not establish legibility or reproduction performance.
+The [lockup and scale study](EMBLEM-02B-LOCKUP-SCALE-STUDY-03.svg) explores stacked and horizontal compositions, reversed use and proportional size references. The [geometry study 04](EMBLEM-02B-GEOMETRY-STUDY-04.svg) compares the baseline 02B counterform with reinforced and widened E cutouts. The [reproduction test 05](EMBLEM-02B-REPRODUCTION-TEST-05.svg) compares symbol-only light/reverse presentations and relative reduction samples. These are visual screening tools only; exact raster exports, device inspection and physical reproduction tests remain pending.
 
 ### Detailed 02B constructions
 
@@ -71,10 +71,10 @@ The studies include provisional wordmark pairings and light/dark monochrome pres
 ## Next review criteria
 
 1. Compare the three symbols in pure black and reversed white.
-2. Test symbol-only, wordmark-only and combined lockups.
-3. Test 16 px, 24 px, 32 px and 12 mm print width using actual raster exports and physical output.
+2. Export exact raster sizes at 16 px, 24 px and 32 px, then inspect at 100% on target devices.
+3. Test 12 mm physical print width and actual foil/engraving samples.
 4. Check the acute accent, optical balance and wordmark spacing.
-5. Test light/dark backgrounds and likely foil/engraving reproduction.
+5. Test light/dark backgrounds and likely reproduction methods.
 6. Conduct a similarity and trademark review before commercial release.
 
 ## Approval status
