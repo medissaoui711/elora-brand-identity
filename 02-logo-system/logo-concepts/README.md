@@ -24,6 +24,8 @@ See [EMBLEM-REFINEMENT-BOARD-01.svg](EMBLEM-REFINEMENT-BOARD-01.svg) and the pro
 
 Studies 04 and 05 are exploratory screening sheets, not final recommendations or approvals. Reduction samples are relative SVG illustrations, not actual device-rendering or physical print proof. Exact raster exports and physical reproduction tests remain pending.
 
+- [raster-tests/RASTER-SCREENING-06.md](raster-tests/RASTER-SCREENING-06.md) — documents exact-size 16 px, 24 px and 32 px PNG rendering for all three 02B constructions; reproducible with [scripts/render_02b_raster_tests.py](../../../scripts/render_02b_raster_tests.py).
+
 ## Status
 
 All variants and construction studies remain exploratory. None is approved as the final logo or production artwork. Final selection requires real rendering, small-size legibility, typography, background, similarity, and reproduction tests.
