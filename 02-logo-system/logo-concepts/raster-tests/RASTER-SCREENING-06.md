@@ -10,13 +10,13 @@ Move beyond proportional vector illustrations by rendering the three 02B counter
 
 ## Reproducible output
 
-The script at [scripts/render_02b_raster_tests.py](../../../scripts/render_02b_raster_tests.py) creates nine transparent PNG files:
+The script at [scripts/render_02b_raster_tests.py](../../../scripts/render_02b_raster_tests.py) recreates nine transparent PNG files from the actual outer and counterform paths recorded in study 05. The generated files are committed in [generated/](generated/):
 
 | Construction | 16 px | 24 px | 32 px |
 |---|---|---|---|
-| 02B–A — Baseline | PNG | PNG | PNG |
-| 02B–B — Reinforced | PNG | PNG | PNG |
-| 02B–C — Widened | PNG | PNG | PNG |
+| 02B–A — Baseline | [16 px](generated/EMBLEM-02B-A-16px.png) | [24 px](generated/EMBLEM-02B-A-24px.png) | [32 px](generated/EMBLEM-02B-A-32px.png) |
+| 02B–B — Reinforced | [16 px](generated/EMBLEM-02B-B-16px.png) | [24 px](generated/EMBLEM-02B-B-24px.png) | [32 px](generated/EMBLEM-02B-B-32px.png) |
+| 02B–C — Widened | [16 px](generated/EMBLEM-02B-C-16px.png) | [24 px](generated/EMBLEM-02B-C-24px.png) | [32 px](generated/EMBLEM-02B-C-32px.png) |
 
 Output folder: `generated/`  
 Dependency: `cairosvg` (`python -m pip install cairosvg`)
@@ -33,8 +33,8 @@ A local render was generated and inspected at 16 px and 32 px for the reinforced
 
 ## Limitations
 
-- The PNGs are exact-size raster outputs from the exploratory geometry encoded in the script; they are not browser screenshots or tests across real devices and display densities.
-- The geometry in this screening script is a normalized test construction based on the study 05 variants. It does not replace or modify the source SVG artwork.
+- The PNGs are exact-size raster outputs from the outer and counterform paths recorded in study 05; they are not browser screenshots or tests across real devices and display densities.
+- The script reproduces the three symbol path constructions from study 05 without changing the source SVG artwork.
 - No 12 mm physical print, foil, embossing, engraving, or production-process sample has been tested.
 - No trademark or similarity review has been completed.
 - No variant is selected or approved by this test.
