@@ -104,4 +104,8 @@ Attach or link:
 - Measurement photograph showing the 20 mm control square.
 - Supplier proof or process sample, if applicable.
 
-**Current evidence status:** No physical print or supplier sample has been received or inspected in this record.
+**Image review note:** The submitted sheet image showed the reversed samples as solid white droplet silhouettes without the E counterform. Source inspection confirmed a construction error: the counterform path was rendered white on white in the reversed presentation. The SVG was corrected in commit `939da7096b2dd7d2411841eef5abb32016148184` so the E counterform is knocked out in the black background color.
+
+**Physical measurement status:** The supplied image alone does not establish that the sheet was physically printed at 100% or that the 20 × 20 mm control measures correctly. A ruler measurement and confirmation of the actual print are still required.
+
+**Current evidence status:** A sheet image was received and reviewed; physical scale verification and supplier-process samples remain pending.
