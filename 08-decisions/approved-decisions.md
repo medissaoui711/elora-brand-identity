@@ -14,5 +14,6 @@ Only decisions explicitly confirmed by the project owner are recorded here.
 | ELORA-DEC-008 | Explore gold lettering and an independent symbol. | Approved as exploration direction |
 | ELORA-DEC-009 | Explore an abstract droplet integrated with an E; avoid a conventional literal droplet. | Approved as exploration direction |
 | ELORA-DEC-010 | Launch activity is resale of ready-made supplier perfumes; blending may be considered later. | Approved |
+| ELORA-DEC-011 | Select **02 — ÉLORA Emblem** as the logo route to refine next. | Approved as design direction only |
 
-Approval of a direction does not approve final artwork, technical specifications, suppliers or production files.
+Approval of a direction does not approve final artwork, technical specifications, suppliers or production files. The three variants (02A, 02B, 02C) remain exploratory until separately reviewed.
