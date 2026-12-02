@@ -35,13 +35,21 @@ The project owner selected **ÉLORA Emblem** as the direction to develop. The se
 | **02B — Facet Emblem** | More geometric droplet with a clearly carved negative-space E | Confident, precise, premium | Preserve a recognizable E while avoiding a shield or crest impression |
 | **02C — Ribbon Crest** | A more fluid outer contour with a continuous inner E gesture | Expressive, fluid, contemporary | Keep the form simple and legible at small sizes |
 
-**Current working recommendation:** 02B — Facet Emblem is the strongest starting point for the next refinement pass because the E is most explicit while the silhouette remains structured. This is a design recommendation, not an owner-approved final selection. All three variants remain exploratory.
+**Current working recommendation:** Continue refining 02B — Facet Emblem, while comparing three constructions: 02B–A Balanced Facet, 02B–B Tall Emblem and 02B–C Cut Facet. This is a design recommendation, not an owner-approved final selection. All constructions remain exploratory.
+
+### Detailed 02B refinement study
+
+![ÉLORA Facet Emblem — detailed refinement 02](02-logo-system/logo-concepts/EMBLEM-02B-REFINEMENT-02.svg)
+
+[Open detailed 02B vector study](02-logo-system/logo-concepts/EMBLEM-02B-REFINEMENT-02.svg)
+
+The second study compares three symbol constructions, paired with a provisional wordmark, on light and dark backgrounds. It is intended to expose silhouette, negative-space and contrast trade-offs before a final construction is selected.
 
 ### Required validation before logo approval
 
 - Compare the three symbols in pure black and reversed white.
 - Test symbol-only and combined symbol/wordmark lockups.
-- Check legibility at 16 px, 24 px, 32 px and 12 mm print width.
+- Check legibility at 16 px, 24 px, 32 px and 12 mm print width, including the three 02B constructions.
 - Inspect the É accent, letter spacing, optical balance and wordmark proportions.
 - Test light and dark backgrounds and likely foil/engraving reproduction.
 - Conduct a similarity and trademark review before commercial release.
