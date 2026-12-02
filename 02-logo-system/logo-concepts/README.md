@@ -19,9 +19,10 @@ See [EMBLEM-REFINEMENT-BOARD-01.svg](EMBLEM-REFINEMENT-BOARD-01.svg) and the pro
 
 - [EMBLEM-02B-REFINEMENT-02.svg](EMBLEM-02B-REFINEMENT-02.svg) — compares three 02B constructions.
 - [EMBLEM-02B-LOCKUP-SCALE-STUDY-03.svg](EMBLEM-02B-LOCKUP-SCALE-STUDY-03.svg) — explores stacked/horizontal lockups and proportional size references.
-- [EMBLEM-02B-GEOMETRY-STUDY-04.svg](EMBLEM-02B-GEOMETRY-STUDY-04.svg) — compares the baseline E counterform with reinforced and widened alternatives, including monochrome/reverse presentations.
+- [EMBLEM-02B-GEOMETRY-STUDY-04.svg](EMBLEM-02B-GEOMETRY-STUDY-04.svg) — compares the baseline E counterform with reinforced and widened alternatives.
+- [EMBLEM-02B-REPRODUCTION-TEST-05.svg](EMBLEM-02B-REPRODUCTION-TEST-05.svg) — compares symbol-only light/reverse presentations and relative reduction samples.
 
-Study 04 is a geometry experiment, not a final recommendation or an approval. Its reduction samples are relative SVG illustrations and must not be treated as actual device-rendering or print proof.
+Studies 04 and 05 are exploratory screening sheets, not final recommendations or approvals. Reduction samples are relative SVG illustrations, not actual device-rendering or physical print proof. Exact raster exports and physical reproduction tests remain pending.
 
 ## Status
 
