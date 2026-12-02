@@ -6,3 +6,8 @@
 - Added logo, visual-system, applications, store-identity, mockup and production work areas.
 - Separated confirmed owner decisions from proposals and pending decisions.
 - No final logo or production-ready artwork was created.
+
+## [0.2.0] — 2026-12-03
+- Added three exploratory logo routes: ÉLORA Flow, ÉLORA Emblem and ÉLORA Signature.
+- Added preliminary comparison criteria and refinement/approval gates.
+- Kept all three directions unapproved; no production artwork was released.
