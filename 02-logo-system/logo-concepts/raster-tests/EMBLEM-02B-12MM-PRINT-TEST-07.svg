@@ -23,9 +23,9 @@
 <path d="M12 27H198" class="line"/>
 <text x="12" y="35" class="lab">01 / POSITIVE MONOCHROME — BLACK SYMBOL ON WHITE</text>
 <g class="ink">
-<g transform="translate(33 42) scale(.024)"><use href="#A"/></g>
-<g transform="translate(99 42) scale(.024)"><use href="#B"/></g>
-<g transform="translate(165 42) scale(.024)"><use href="#C"/></g>
+<g transform="translate(25.8 42) scale(.024)"><use href="#A"/></g>
+<g transform="translate(91.8 42) scale(.024)"><use href="#B"/></g>
+<g transform="translate(157.8 42) scale(.024)"><use href="#C"/></g>
 </g>
 <text x="33" y="60" text-anchor="middle" class="lab">02B–A</text>
 <text x="99" y="60" text-anchor="middle" class="lab">02B–B</text>
@@ -38,9 +38,9 @@
 <rect x="150" y="82" width="30" height="36" class="ink"/>
 </g>
 <g fill="#fff">
-<g transform="translate(29.4 85) scale(.018)"><use href="#A"/></g>
-<g transform="translate(95.4 85) scale(.018)"><use href="#B"/></g>
-<g transform="translate(161.4 85) scale(.018)"><use href="#C"/></g>
+<g transform="translate(25.8 94) scale(.024)"><use href="#A"/></g>
+<g transform="translate(91.8 94) scale(.024)"><use href="#B"/></g>
+<g transform="translate(157.8 94) scale(.024)"><use href="#C"/></g>
 </g>
 <text x="33" y="124" text-anchor="middle" class="lab">02B–A</text>
 <text x="99" y="124" text-anchor="middle" class="lab">02B–B</text>
