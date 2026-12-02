@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" role="img" aria-labelledby="title desc">
+<title id="title">ÉLORA 02B physical-size screening sheet — 12 mm</title>
+<desc id="desc">A4 print-at-100-percent comparison of three 02B symbol constructions at a true 12 millimeter symbol height, including positive and reversed monochrome samples. Exploratory, not approved artwork.</desc>
+<defs>
+<style>
+.paper{fill:#fff}.ink{fill:#171717}.white{fill:#fff}.line{stroke:#999;stroke-width:.2;fill:none}
+.head{font: bold 5px Arial,sans-serif;letter-spacing:.8px;fill:#171717}
+.sub{font: 2.5px Arial,sans-serif;letter-spacing:.35px;fill:#555}
+.lab{font:bold 3px Arial,sans-serif;letter-spacing:.3px;fill:#171717}
+.note{font:2.2px Arial,sans-serif;fill:#444}
+</style>
+<path id="outer" d="M300 0 C242 83 158 174 158 318 C158 434 212 500 300 500 C388 500 442 434 442 318 C442 174 358 83 300 0 Z"/>
+<path id="cutA" d="M226 238 H374 V273 H263 V314 H351 V349 H263 V390 H374 V425 H226 Z"/>
+<path id="cutB" d="M210 226 H390 V274 H258 V309 H360 V357 H258 V390 H390 V438 H210 Z"/>
+<path id="cutC" d="M198 220 H402 V270 H252 V307 H370 V357 H252 V394 H402 V444 H198 Z"/>
+<g id="A" fill-rule="evenodd"><use href="#outer"/><use href="#cutA" fill="#fff"/></g>
+<g id="B" fill-rule="evenodd"><use href="#outer"/><use href="#cutB" fill="#fff"/></g>
+<g id="C" fill-rule="evenodd"><use href="#outer"/><use href="#cutC" fill="#fff"/></g>
+</defs>
+<rect width="210" height="297" class="paper"/>
+<text x="105" y="15" text-anchor="middle" class="head">ÉLORA / 02B — PHYSICAL SIZE TEST</text>
+<text x="105" y="21" text-anchor="middle" class="sub">12 mm SYMBOL HEIGHT · PRINT AT 100% · DO NOT SCALE TO FIT</text>
+<path d="M12 27H198" class="line"/>
+<text x="12" y="35" class="lab">01 / POSITIVE MONOCHROME — BLACK SYMBOL ON WHITE</text>
+<g class="ink">
+<g transform="translate(33 42) scale(.024)"><use href="#A"/></g>
+<g transform="translate(99 42) scale(.024)"><use href="#B"/></g>
+<g transform="translate(165 42) scale(.024)"><use href="#C"/></g>
+</g>
+<text x="33" y="60" text-anchor="middle" class="lab">02B–A</text>
+<text x="99" y="60" text-anchor="middle" class="lab">02B–B</text>
+<text x="165" y="60" text-anchor="middle" class="lab">02B–C</text>
+<path d="M12 68H198" class="line"/>
+<text x="12" y="76" class="lab">02 / REVERSED MONOCHROME — WHITE SYMBOL ON BLACK</text>
+<g>
+<rect x="18" y="82" width="30" height="36" class="ink"/>
+<rect x="84" y="82" width="30" height="36" class="ink"/>
+<rect x="150" y="82" width="30" height="36" class="ink"/>
+</g>
+<g fill="#fff">
+<g transform="translate(29.4 85) scale(.018)"><use href="#A"/></g>
+<g transform="translate(95.4 85) scale(.018)"><use href="#B"/></g>
+<g transform="translate(161.4 85) scale(.018)"><use href="#C"/></g>
+</g>
+<text x="33" y="124" text-anchor="middle" class="lab">02B–A</text>
+<text x="99" y="124" text-anchor="middle" class="lab">02B–B</text>
+<text x="165" y="124" text-anchor="middle" class="lab">02B–C</text>
+<path d="M12 133H198" class="line"/>
+<text x="12" y="141" class="lab">03 / MEASUREMENT CONTROL</text>
+<rect x="20" y="151" width="20" height="20" class="line"/>
+<path d="M20 176H40" class="line"/>
+<text x="45" y="164" class="note">20 × 20 mm reference square — verify with a physical ruler</text>
+<path d="M20 185H32" stroke="#171717" stroke-width=".5"/>
+<path d="M20 182V188 M32 182V188" stroke="#171717" stroke-width=".3"/>
+<text x="37" y="186" class="note">12 mm scale reference</text>
+<text x="12" y="205" class="lab">PRINTING INSTRUCTIONS</text>
+<text x="12" y="213" class="note">1. Print on A4 at Actual Size / 100%. Disable Fit to Page and automatic scaling.</text>
+<text x="12" y="219" class="note">2. Measure the 20 mm reference square. If it is not exactly 20 mm, reject the print.</text>
+<text x="12" y="225" class="note">3. Inspect E-counterform clarity, edge quality and silhouette at normal viewing distance.</text>
+<text x="12" y="231" class="note">4. Repeat with the intended print process, paper, foil or engraving supplier.</text>
+<path d="M12 240H198" class="line"/>
+<text x="105" y="249" text-anchor="middle" class="lab">EXPLORATORY TEST — NOT FINAL LOGO ARTWORK</text>
+<text x="105" y="256" text-anchor="middle" class="note">The owner has not selected or approved any 02B construction.</text>
+<text x="105" y="263" text-anchor="middle" class="note">Physical appearance may vary by printer, substrate, foil and engraving method.</text>
+<text x="105" y="282" text-anchor="middle" class="sub">ÉLORA BRAND IDENTITY / REPRODUCTION VALIDATION</text>
+</svg>
