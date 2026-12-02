@@ -35,3 +35,10 @@
 - Included monochrome/reverse presentations and relative reduction illustrations.
 - Updated logo-concept documentation and linked the new study.
 - Kept all constructions exploratory; no final logo, typography or production asset was approved.
+
+## [0.7.0] — 2026-12-03
+- Added a monochrome/reverse and relative-reduction screening sheet for the 02B symbol constructions.
+- Compared symbol-only presentations for baseline, reinforced and widened counterforms.
+- Updated logo-concept documentation with the next technical validation gates.
+- Clarified that vector reduction illustrations are not actual pixel captures or physical print proof.
+- No final logo or production artwork was approved.
