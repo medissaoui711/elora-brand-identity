@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1320" viewBox="0 0 1800 1320" role="img" aria-labelledby="title desc">
+<title id="title">ÉLORA 02B reproduction and contrast test 05</title>
+<desc id="desc">Exploratory monochrome and relative reduction comparison of three 02B emblem counterform constructions. Not actual raster or print proof.</desc>
+<defs>
+<style>
+.paper{fill:#F5F0E7}.ink{fill:#171717}.white{fill:#fff}.gold{fill:#B99758}.muted{fill:#756D60}.rule{stroke:#D8CEBC;stroke-width:2}
+.h{font:600 28px Arial,sans-serif;letter-spacing:3px}.sub{font:14px Arial,sans-serif;letter-spacing:2px}.lab{font:600 17px Arial,sans-serif;letter-spacing:1.5px}.small{font:13px Arial,sans-serif;letter-spacing:.4px}
+</style>
+<path id="outer" d="M300 0 C242 83 158 174 158 318 C158 434 212 500 300 500 C388 500 442 434 442 318 C442 174 358 83 300 0 Z"/>
+<path id="cutA" d="M226 238 H374 V273 H263 V314 H351 V349 H263 V390 H374 V425 H226 Z"/>
+<path id="cutB" d="M210 226 H390 V274 H258 V309 H360 V357 H258 V390 H390 V438 H210 Z"/>
+<path id="cutC" d="M198 220 H402 V270 H252 V307 H370 V357 H252 V394 H402 V444 H198 Z"/>
+<g id="A"><use href="#outer"/><use href="#cutA" fill="#F5F0E7"/></g>
+<g id="B"><use href="#outer"/><use href="#cutB" fill="#F5F0E7"/></g>
+<g id="C"><use href="#outer"/><use href="#cutC" fill="#F5F0E7"/></g>
+</defs>
+<rect width="1800" height="1320" class="paper"/>
+<text x="900" y="68" text-anchor="middle" class="ink h">ÉLORA / 02B REPRODUCTION TEST</text>
+<text x="900" y="104" text-anchor="middle" class="muted sub">STUDY 05 · MONOCHROME / CONTRAST / RELATIVE REDUCTION</text>
+<text x="900" y="165" text-anchor="middle" class="ink lab">01 / SYMBOL-ONLY COMPARISON ON LIGHT FIELD</text>
+<path d="M600 190V600 M1200 190V600" class="rule"/>
+<g class="ink">
+<g transform="translate(95 210) scale(.55)"><use href="#A"/></g>
+<g transform="translate(695 210) scale(.55)"><use href="#B"/></g>
+<g transform="translate(1295 210) scale(.55)"><use href="#C"/></g>
+</g>
+<text x="300" y="540" text-anchor="middle" class="ink lab">A / BASELINE</text>
+<text x="900" y="540" text-anchor="middle" class="ink lab">B / REINFORCED</text>
+<text x="1500" y="540" text-anchor="middle" class="ink lab">C / WIDENED</text>
+<path d="M80 625H1720" class="rule"/>
+<text x="900" y="675" text-anchor="middle" class="ink lab">02 / REVERSED CONTRAST — WHITE SYMBOL ON BLACK</text>
+<rect x="110" y="710" width="500" height="210" rx="5" class="ink"/>
+<rect x="650" y="710" width="500" height="210" rx="5" class="ink"/>
+<rect x="1190" y="710" width="500" height="210" rx="5" class="ink"/>
+<g fill="#fff">
+<g transform="translate(215 730) scale(.38)"><use href="#A"/></g>
+<g transform="translate(755 730) scale(.38)"><use href="#B"/></g>
+<g transform="translate(1295 730) scale(.38)"><use href="#C"/></g>
+</g>
+<text x="360" y="895" text-anchor="middle" fill="#fff" class="small">A / REVERSE</text>
+<text x="900" y="895" text-anchor="middle" fill="#fff" class="small">B / REVERSE</text>
+<text x="1440" y="895" text-anchor="middle" fill="#fff" class="small">C / REVERSE</text>
+<path d="M80 950H1720" class="rule"/>
+<text x="900" y="995" text-anchor="middle" class="ink lab">03 / RELATIVE REDUCTION — SAME SVG GEOMETRY, DIFFERENT DISPLAY SCALES</text>
+<g class="ink">
+<g transform="translate(220 1030) scale(.032)"><use href="#A"/></g>
+<g transform="translate(520 1030) scale(.032)"><use href="#B"/></g>
+<g transform="translate(820 1030) scale(.048)"><use href="#B"/></g>
+<g transform="translate(1120 1030) scale(.064)"><use href="#B"/></g>
+<g transform="translate(1450 1030) scale(.08)"><use href="#C"/></g>
+</g>
+<text x="220" y="1130" text-anchor="middle" class="muted small">A / 16 REF.</text>
+<text x="520" y="1130" text-anchor="middle" class="muted small">B / 16 REF.</text>
+<text x="820" y="1130" text-anchor="middle" class="muted small">B / 24 REF.</text>
+<text x="1120" y="1130" text-anchor="middle" class="muted small">B / 32 REF.</text>
+<text x="1450" y="1130" text-anchor="middle" class="muted small">C / 40 REF.</text>
+<text x="900" y="1200" text-anchor="middle" class="muted small">Relative vector illustrations only — not browser pixel captures, optical legibility certification, or physical print samples.</text>
+<text x="900" y="1235" text-anchor="middle" class="muted small">Before approval: export exact raster sizes, inspect at 100% on target devices, and test physical foil/engraving samples.</text>
+<text x="900" y="1270" text-anchor="middle" class="muted small">No option is selected or approved by this study.</text>
+</svg>
