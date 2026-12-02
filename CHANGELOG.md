@@ -17,3 +17,9 @@
 - Added an original SVG exploration board with three variants: 02A Soft Arch, 02B Facet Emblem and 02C Ribbon Crest.
 - Updated the root README, logo-concepts documentation and decision register.
 - Marked the three variants as exploratory; no final logo or production asset has been approved.
+
+## [0.4.0] — 2026-12-03
+- Added a detailed vector refinement study for the recommended 02B Facet Emblem route.
+- Compared three constructions: Balanced Facet, Tall Emblem and Cut Facet.
+- Included provisional wordmark pairings and light/dark monochrome presentation for review.
+- Updated the README and concept record; all artwork remains exploratory and unapproved.
