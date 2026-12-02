@@ -54,7 +54,7 @@ The selected Emblem route has been translated into three vector studies for comp
 | **02B — Facet Emblem** | Geometric droplet with a more explicit negative-space E | Clear E recognition without a shield/crest appearance |
 | **02C — Ribbon Crest** | Fluid contour with a continuous inner E gesture | Simplicity and legibility at small sizes |
 
-The initial comparison is documented in [EMBLEM-REFINEMENT-BOARD-01.svg](EMBLEM-REFINEMENT-BOARD-01.svg). A deeper study of route 02B is documented in [EMBLEM-02B-REFINEMENT-02.svg](EMBLEM-02B-REFINEMENT-02.svg). Both are exploratory vector presentations, not final logos.
+The initial comparison is documented in [EMBLEM-REFINEMENT-BOARD-01.svg](EMBLEM-REFINEMENT-BOARD-01.svg). A deeper study of route 02B is documented in [EMBLEM-02B-REFINEMENT-02.svg](EMBLEM-02B-REFINEMENT-02.svg). Both are exploratory vector presentations, not final logos. A further [lockup and scale study](EMBLEM-02B-LOCKUP-SCALE-STUDY-03.svg) explores stacked and horizontal compositions, reversed use and proportional size references.
 
 ### Detailed 02B constructions
 
@@ -65,6 +65,8 @@ The initial comparison is documented in [EMBLEM-REFINEMENT-BOARD-01.svg](EMBLEM-
 | **02B–C Cut Facet** | Angular shoulders and architectural outer contour | Stronger silhouette; risk of excessive rigidity |
 
 The study includes provisional wordmark pairings and light/dark monochrome presentation. These are visual comparisons only; typography has not been selected or licensed, and no production testing has been completed.
+
+The follow-up lockup study explores symbol/wordmark arrangements and reference sizes. Its scale samples are proportional illustrations, not verified pixel-rendering or physical print tests.
 
 ## Next review criteria
 
