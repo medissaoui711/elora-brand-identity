@@ -1,8 +1,8 @@
 # ÉLORA — Logo Concept Exploration 01
 
-**Status:** Exploratory directions only — not approved artwork  
-**Revision:** 0.1.0  
-**Purpose:** Establish three distinct routes for owner review before any vector master is developed.
+**Status:** Historical concept exploration; route 02 selected for refinement  
+**Revision:** 0.2.0  
+**Purpose:** Record the three original logo routes and preserve the rationale for the owner's selection.
 
 ## Shared design requirements
 - Exact brand spelling: **ÉLORA**, including the acute accent on É.
@@ -13,7 +13,9 @@
 - Explore the abstract droplet and integrated E idea without relying on a generic stock droplet.
 - Must work in monochrome and at small sizes, not only as a gold presentation render.
 
-## Concept 01 — ÉLORA Flow
+## Original concept routes
+
+### Concept 01 — ÉLORA Flow
 **Idea:** An organic, flowing droplet formed from a continuous ribbon. The internal curve hints at an E through layered negative space.
 
 **Character:** Soft, sensorial, elegant and expressive.
@@ -22,20 +24,18 @@
 
 **Risks to resolve:** The inner curves may read as leaves or flames rather than an E; fine ribbon details may collapse at small sizes; could drift toward a beauty/skincare cliché.
 
-**Refinement brief:** Reduce the number of internal strokes, make the E relationship intentional rather than incidental, and test a one-color silhouette.
-
-## Concept 02 — ÉLORA Emblem
-**Idea:** A more geometric droplet/emblem built around a clear vertical structure and an E integrated through negative space.
+### Concept 02 — ÉLORA Emblem
+**Idea:** A geometric droplet/emblem built around a clear vertical structure and an E integrated through negative space.
 
 **Character:** Structured, confident, architectural and premium.
 
-**Strengths to test:** Most direct interpretation of the requested droplet + E; potentially strongest independent symbol; likely to reproduce well in engraving, foil and signage if simplified.
+**Strengths to test:** Direct interpretation of the requested droplet + E; potential as an independent symbol; could reproduce well in engraving, foil and signage if simplified.
 
 **Risks to resolve:** May feel too rigid or resemble a generic shield/crest; symmetry and internal cuts need distinctive proportions.
 
-**Refinement brief:** Soften the geometry slightly, create a unique outer contour, remove unnecessary internal divisions, and test at favicon and stamp sizes.
+**Owner decision:** Selected as the route to refine next. This does not approve a final mark.
 
-## Concept 03 — ÉLORA Signature
+### Concept 03 — ÉLORA Signature
 **Idea:** A calligraphic, continuous E gesture that suggests a droplet through its enclosing sweep, paired with a widely spaced wordmark.
 
 **Character:** Fashion-led, fluid, minimal and contemporary.
@@ -44,29 +44,29 @@
 
 **Risks to resolve:** Droplet association may be too subtle; script-like mark may be harder to reproduce consistently; wordmark spacing and accent need careful optical correction.
 
-**Refinement brief:** Preserve the expressive single gesture while improving immediate recognition as an E; ensure the mark does not depend on delicate hairlines.
+## Route 02 — refinement variants
 
-## Comparative assessment — initial design judgment, not user approval
+The selected Emblem route has been translated into three vector studies for comparison:
 
-| Criterion | 01 Flow | 02 Emblem | 03 Signature |
-|---|---|---|---|
-| Droplet association | Strong | Strong | Moderate |
-| E integration | Moderate | Strong | Strong |
-| Quiet luxury fit | Strong | Strong | Strong |
-| Small-size potential | Needs simplification | Promising | Needs stroke testing |
-| Distinctiveness potential | Moderate | Strong | Strong |
-| Overall role | Organic route | Structured route | Expressive route |
+| Variant | Design approach | Primary test |
+|---|---|---|
+| **02A — Soft Arch** | Rounded outer droplet and calm cut-out E | Distinctiveness without becoming generic |
+| **02B — Facet Emblem** | Geometric droplet with a more explicit negative-space E | Clear E recognition without a shield/crest appearance |
+| **02C — Ribbon Crest** | Fluid contour with a continuous inner E gesture | Simplicity and legibility at small sizes |
 
-This is a preliminary design assessment from the concept descriptions, not market testing or trademark clearance.
+The studies are documented in [EMBLEM-REFINEMENT-BOARD-01.svg](EMBLEM-REFINEMENT-BOARD-01.svg). The board is an exploratory vector presentation, not a final logo.
 
-## Recommended next design pass
-Develop refined black-and-white vector studies for all three directions before selecting a winner. For each route, prepare:
-1. Symbol alone.
-2. Wordmark alone.
-3. Combined primary lockup.
-4. One-color positive and reversed versions.
-5. Small-size tests at 16 px, 24 px, 32 px and 12 mm print width.
-6. A basic similarity scan before any public or commercial use.
+## Next review criteria
+
+1. Compare the three symbols in pure black and reversed white.
+2. Test symbol-only, wordmark-only and combined lockups.
+3. Test 16 px, 24 px, 32 px and 12 mm print width.
+4. Check the acute accent, optical balance and wordmark spacing.
+5. Test light/dark backgrounds and likely foil/engraving reproduction.
+6. Conduct a similarity and trademark review before commercial release.
 
 ## Approval status
-**No concept is selected.** The project owner must choose a preferred route or request a hybrid direction. The generated presentation board is a visual exploration aid only; it is not a source vector, final logo, or production-ready asset.
+
+**Approved:** Route 02 — ÉLORA Emblem as the direction for further refinement.
+
+**Not yet approved:** 02A, 02B or 02C as the final variant; final symbol geometry; wordmark typography; exact colors; or any production asset.
