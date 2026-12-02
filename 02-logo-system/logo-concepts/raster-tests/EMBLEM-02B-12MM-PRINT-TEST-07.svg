@@ -37,10 +37,14 @@
 <rect x="84" y="82" width="30" height="36" class="ink"/>
 <rect x="150" y="82" width="30" height="36" class="ink"/>
 </g>
-<g fill="#fff">
-<g transform="translate(25.8 94) scale(.024)"><use href="#A"/></g>
-<g transform="translate(91.8 94) scale(.024)"><use href="#B"/></g>
-<g transform="translate(157.8 94) scale(.024)"><use href="#C"/></g>
+<!-- Reversed samples: render the white outer silhouette, then cut the E counterform out in the black background color. -->
+<g>
+<g transform="translate(25.8 94) scale(.024)" fill="#fff"><use href="#outer"/></g>
+<g transform="translate(25.8 94) scale(.024)" fill="#171717"><use href="#cutA"/></g>
+<g transform="translate(91.8 94) scale(.024)" fill="#fff"><use href="#outer"/></g>
+<g transform="translate(91.8 94) scale(.024)" fill="#171717"><use href="#cutB"/></g>
+<g transform="translate(157.8 94) scale(.024)" fill="#fff"><use href="#outer"/></g>
+<g transform="translate(157.8 94) scale(.024)" fill="#171717"><use href="#cutC"/></g>
 </g>
 <text x="33" y="124" text-anchor="middle" class="lab">02B–A</text>
 <text x="99" y="124" text-anchor="middle" class="lab">02B–B</text>
